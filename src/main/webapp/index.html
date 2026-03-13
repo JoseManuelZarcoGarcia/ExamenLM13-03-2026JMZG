@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+	<div class="container">
+		<div class="formulario">
+			<label>Matricula: <input type="text" id="matricula"></label>
+			<label>Modelo: <input type="text" id="modelo"></label> <label>Precio:
+				<input type="number" id="precio">
+			</label> <label>Fecha de última ITV: <input type="date"
+				id="itv"></label> <br>
+			<button onclick="anyadirNuevoVehiculo()">Enviar</button>
+		</div>
+
+		
+		<div class="tabla">
+		<div>
+		<label>Filtros: </label>
+			<button onclick="filtroNormal()">Ver Todos</button>
+			<button onclick="filtroPremium()">Premium (>50€)</button>
+			<button>Alerta ITV</button>
+		</div>
+			<table id="tablaVehiculos">
+				<tr>
+					<td>Matrícula</td>
+					<td>Modelo</td>
+					<td>Precio</td>
+					<td>ITV</td>
+					<td>Acciones</td>
+				</tr>
+				
+			</table>
+		</div>
+
+		<div id="total">Ingreso Máximo Diario: €</div>
+	</div>
+
+	<script type="text/javascript" src="main.js"></script>
+	<script type="text/javascript" src="utils_flota.js"></script>
+</body>
+</html>
